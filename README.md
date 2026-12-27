@@ -1,3 +1,5 @@
+[![Aditya Jain — Security Engineer | SecOps · EDR · Detection & Automation](./assets/profile-banner.jpg)](https://adityasec32.systems)
+
 # Aditya Jain
 
 **Security Engineer — SecOps, EDR/UEM, Detection Engineering & Security Automation**  
