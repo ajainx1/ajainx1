@@ -35,7 +35,7 @@ Noida, India · 4+ years across enterprise U.S. financial services, government (
 - **DevSecOps CI/CD Security Pipeline** — Automated pre-deployment GitHub Actions security gates integrating SAST (`Semgrep`), DAST (`OWASP ZAP`), container scanning (`Trivy`), and IaC checks.
 - **Automated LAN Deployment & Integrity System** — Isolated PXE deployment utility with automated OS provisioning, SHA-256 hash integrity verification, and encrypted internal transfers (`Python`, `Bash`, `PXE`).
 - **[CyberKarma](https://cyberkarma.me)** — Gamified cybersecurity education platform converting verified quiz completions into meals and veterinary aid for rescue animals in Patna (`React`, `Python`, `Google Gemini`).
-- **[JumpStreet](https://www.jumpstreet.tech)** *(Side Project)* — Synthetic KITE paper-trading replay lab and operational alert simulator built with Next.js & TypeScript ([Source](https://github.com/ajainx1/jumpstreet.tech)).
+- **[JumpStreet / Orca6™](https://www.jumpstreet.tech)** *(Side Project)* — Trading automation platform (`Orca6™` bot, private core) with a public Next.js & TypeScript web workspace for KITE paper-trading replay, cloud VM sizing, and operational alert simulation ([Frontend Source](https://github.com/ajainx1/jumpstreet.tech)).
 
 ---
 
